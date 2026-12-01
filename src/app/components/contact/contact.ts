@@ -13,7 +13,7 @@ import { CommonModule } from '@angular/common';
           <span class="badge">¿Hablamos?</span>
           <h2 class="title">¿Tienes un proyecto o vacante en mente?</h2>
           <p class="subtitle">
-            Estoy disponible para proyectos de desarrollo Angular, integración de APIs y oportunidades en análisis de datos.
+            Busco sumarme a un equipo donde aportar y seguir creciendo. Cuento con experiencia práctica en desarrollo frontend y full-stack, consumo de APIs, maquetación moderna y sistema de control de versiones con GIT.
           </p>
 
           <div class="contact-buttons">
